@@ -1,0 +1,151 @@
+:root {
+    --brand: #8e2f5d;
+    --bg: #fff9fb;
+    --card: #ffffff;
+    --text: #2d3436;
+    --muted: #636e72;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+header {
+    background: var(--card);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--brand);
+}
+
+#nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+#nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.9rem;
+}
+
+.sec {
+    padding: 3rem 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-sec {
+    background: linear-gradient(rgba(216, 27, 96, 0.1), rgba(216, 27, 96, 0.05));
+    padding: 5rem 1.5rem;
+    border-radius: 0 0 50px 50px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    color: var(--brand);
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--brand);
+}
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: var(--card);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.price {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: var(--brand);
+    font-size: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--brand);
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: opacity 0.3s;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+    font-size: 1.2rem;
+}
+
+.delivery-info {
+    background: var(--card);
+    padding: 1.5rem;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: right;
+    margin-top: 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #f1f1f1;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    h1 {
+        font-size: 3rem;
+    }
+}
